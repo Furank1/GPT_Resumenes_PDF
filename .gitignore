@@ -1,0 +1,38 @@
+# Variables de entorno (datos sensibles)
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Base de datos SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos subidos
+backend/uploads/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Docker
+*.log
